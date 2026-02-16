@@ -1,0 +1,39 @@
+/* Why Qubital Styles */
+#why-qubital {
+    background-color: var(--bg-card);
+    /* Section background */
+}
+
+.card-flat {
+    background-color: var(--primary-navy);
+    /* Card background distinct from section */
+    padding: 2.5rem;
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow-sm);
+    transition: var(--transition);
+    height: 100%;
+    border: 1px solid transparent;
+}
+
+.card-flat:hover {
+    border-color: var(--secondary-teal);
+    transform: translateY(-5px);
+}
+
+.card-flat h3 {
+    color: var(--text-light);
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+.card-flat p {
+    color: var(--text-slate);
+    font-size: 1rem;
+    line-height: 1.7;
+}
+
+@media (max-width: 768px) {
+    .col-3 {
+        grid-template-columns: 1fr;
+    }
+}

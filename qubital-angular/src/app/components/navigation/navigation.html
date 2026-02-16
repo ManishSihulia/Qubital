@@ -2,15 +2,21 @@
     <div class="container nav-flex">
         <div class="brand-container">
             <a routerLink="/" fragment="home" class="logo-text">Qubital</a>
-            <span class="logo-tagline">Digital Transformation & Strategic IT Advisory</span>
+            <span class="logo-tagline">Digital Transformation</span>
         </div>
 
-        <div class="nav-links">
-            <a routerLink="/" fragment="purpose">Mission</a>
-            <a routerLink="/" fragment="why-qubital">Why Us</a>
-            <a routerLink="/" fragment="services">Services</a>
-            <a routerLink="/" fragment="careers">Careers</a>
-            <a routerLink="/" fragment="contact">Contact</a>
+        <button class="hamburger" (click)="toggleMenu()" aria-label="Toggle navigation">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </button>
+
+        <div class="nav-links" [class.active]="isMenuOpen">
+            <a routerLink="/" fragment="purpose" (click)="closeMenu()">Mission</a>
+            <a routerLink="/" fragment="why-qubital" (click)="closeMenu()">Why Us</a>
+            <a routerLink="/" fragment="services" (click)="closeMenu()">Services</a>
+            <a routerLink="/" fragment="careers" (click)="closeMenu()">Careers</a>
+            <a routerLink="/" fragment="contact" (click)="closeMenu()" class="btn-primary nav-cta">Contact</a>
         </div>
     </div>
 </nav>
